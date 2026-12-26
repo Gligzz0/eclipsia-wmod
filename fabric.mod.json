@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "eclipsia",
+	"version": "${version}",
+	"name": "Eclipsia: Reino do Eclipse",
+	"description": "Uma dimensão em eclipse eterno, criaturas lunares e umbrais, um santuário esquecido e o Sol Negro: o chefe que roubou o sol do mundo. Armaduras, armas e comidas do Eclipse.",
+	"authors": [
+		"Equipe Eclipsia"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.eclipsia.Eclipsia"
+		],
+		"client": [
+			"com.eclipsia.client.EclipsiaClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
